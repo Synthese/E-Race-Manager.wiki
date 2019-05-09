@@ -35,7 +35,7 @@ Lizenz: GNU General Public License Version 3.0 (GPLv3)
 
 Mitmachen:
 
-Bitte lesen Sie die Datei contributing.md. https://github.com/arv187/PREM-Podium-race-E-manager/blob/master/CONTRIBUTING.md
+Bitte lesen Sie die Datei contributing.md. https://github.com/Synthese/Test-Online-Sim-Race-Manager/blob/master/CONTRIBUTING.md
 
 
 
