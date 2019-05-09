@@ -23,7 +23,7 @@ Eigenschaften:
     Anzeige und Bearbeiten und anlegen der News. (wird bearbeitet in nächster Version)
     Anzeige verschiedener Module wie Letzte Rennen, kommende Rennen usw.
     Video auf Startseite.
-    Installer Pack mit Dantenbank erstellung.
+    Installer Pack mit Datenbank erstellung.
 
 Credits
 
