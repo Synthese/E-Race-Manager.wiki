@@ -5,14 +5,24 @@ Inhaltsverzeichnis
 Installation
 
 Personalisierung
-1 Wenn Sie ein Forum haben
-2 So personalisieren Sie Fußzeilenlinks (Facebook, YouTube usw.)
-3 Schwarzgrundfarbe ändern
-4 Ändern oder Einfügen eines Bildes in die Slider-Show
-5 Deaktivieren von Frontpage-Blöcken
-6 Hinzufügen Ihres Teamspeak-Viewer-Codes oder anderer Codes zum Comms-Viewer-Block
-7 Hinzufügen Ihres Streaming-Codes zum Streaming-Viewer-Block
-8 Andere Fragen
+1 Forum
+
+2 Fussleiste 
+
+3 Homepage einbinden
+
+4 FAQ einbinden
+
+5 Deaktivieren von Frontpage-Video
+
+6 Hinzufügen eines Discord Servers
+
+7 Hinzufügen von Live Streaming
+
+8 Installer
+
+9 Andere Fragen
+
 
 FAQ
 
