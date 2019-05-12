@@ -1,7 +1,7 @@
-Inhaltsverzeichnis:
+# Inhaltsverzeichnis:
 
-Hinweis: Geeignet für alle die ein wenig Erfahrung mit html haben da einige 
-Sachen direkt im Code angepasst werden können.
+**Hinweis: Geeignet für alle die ein wenig Erfahrung mit html haben da einige **
+**Sachen direkt im Code angepasst werden können.**
 
  
 [Herunterladen](https://github.com/Synthese/E-Race-Manager/releases/)
