@@ -1,16 +1,22 @@
 Inhaltsverzeichnis:
+
 Hinweis: Geeignet für alle die ein wenig Erfahrung mit html haben da einige 
 Sachen direkt im Code angepasst werden können.
+
  
 [Herunterladen](https://github.com/Synthese/E-Race-Manager/releases/)
 
+
 Installation:
+
 Für die installation das Verzeichnis install auf den Webserver hochladen, dann
 die Adresse http:// deine doamin.de/install/ aufrufen und den Anweisungen vom
 Script folgen. Nach Abschluss der Installation kann das Install verzeichnis gelöscht werden.
 
 Personalisierung
+
 1 Forum:
+
 Ein externes Forum kann mit dem Link zum Forum eingebunden werden.
 In einer späteren Version wird einfacher gestaltet werden.
 
