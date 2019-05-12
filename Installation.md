@@ -1,61 +1,61 @@
 # Inhaltsverzeichnis:
 
-**Hinweis: Geeignet für alle die ein wenig Erfahrung mit html haben da einige **
-**Sachen direkt im Code angepasst werden können.**
+**Hinweis: Geeignet für alle die ein wenig Erfahrung mit html haben da einige 
+Sachen direkt im Code angepasst werden können.**
 
  
 [Herunterladen](https://github.com/Synthese/E-Race-Manager/releases/)
 
 
-Installation:
+**Installation:**
 
 Für die installation das Verzeichnis install auf den Webserver hochladen, dann
 die Adresse http:// deine doamin.de/install/ aufrufen und den Anweisungen vom
 Script folgen. Nach Abschluss der Installation kann das Install verzeichnis gelöscht werden.
 
-Personalisierung
+**Personalisierung**
 
-1 Forum:
+_1 Forum:_
 
 Ein externes Forum kann mit dem Link zum Forum eingebunden werden.
 In einer späteren Version wird einfacher gestaltet werden.
 
 
-2 Fussleiste:
+_2 Fussleiste:_
 
 Alle Informationen im Footer sind in der footer.php zu bearbeiten.
 
 
-3 Homepage einbinden:
+_3 Homepage einbinden:_
 
 Man kann eine bestehende Webseite nutzen und in dieser Links zu den einzelnen Bereichen,
 auf der Homapage einbinden.
 
 
-4 FAQ einbinden
+_4 FAQ einbinden_
 
 
-5 Deaktivieren von Frontpage-Video
+_5 Deaktivieren von Frontpage-Video_
 
 Das Video auf der Fronpage ist relativ einfach eingebunden, hier kann man den Bereich raus nehmen und separate Informationen einsetzen. Dies ist im Moment alles hard Codet, was später auch geändert werden soll.
  
-6 Hinzufügen eines Discord Servers
+_6 Hinzufügen eines Discord Servers_
 
 Es ist möglich in einer Box einen Discord oder auch Teamspeak server Modul anzeigen zu lassen.
 Dazu muss nur der iframe in der menulinks.php angepasst werden. Wird später auch anders gelöst.
 
-7 Hinzufügen von Live Streaming
+_7 Hinzufügen von Live Streaming_
 
 Es ist eine box vorgesehen wo der Livestream eingebund werden kann.
 Dies geschieht ebenfalls über einen iframe, in der menurechts.php
 
-8 Installer
+_8 Installer_
 
 
-9 Andere Fragen
+_9 Andere Fragen_
 
 
-FAQ
+_FAQ_
 
 Herunterladen
 Software kann von Github heruntergeladen werden.
